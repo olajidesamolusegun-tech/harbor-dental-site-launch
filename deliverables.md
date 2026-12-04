@@ -10,3 +10,5 @@ Target Launch Date: December 18,2026
  ## Phase 3: QA & Launch (Due Dec 18)
   - [] Test mobile booking form validation at 375px viewport (Owner:QA)
   - [] Client sign-off on staging URL before DNS switch (Owner: Project lead)
+## Active Branch Updates
+- [x] Clinic hours, emergency banner, and booking flow specs finalized staging
